@@ -1,0 +1,6 @@
+{
+  "name": "MediaX",
+  "description": "Offline-first cinema video player, hi-fi music library, equalizer, folder browser, and biometric private vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
